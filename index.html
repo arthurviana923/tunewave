@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TuneWave - Sua música, sua vibe</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>TuneWave</h1>
+        <p>Sua música, sua vibe</p>
+    </header>
+
+    <main>
+        <section class="player">
+            <div class="now-playing">
+                <img src="" alt="Capa da música" id="cover" />
+                <div>
+                    <h2 id="title">Título da música</h2>
+                    <h3 id="artist">Artista</h3>
+                </div>
+            </div>
+
+            <audio id="audio" src=""></audio>
+
+            <div class="controls">
+                <button id="prev">&#9664;&#9664;</button>
+                <button id="play">&#9654;</button>
+                <button id="next">&#9654;&#9654;</button>
+            </div>
+
+            <input type="range" id="progress" value="0" min="0" max="100" />
+
+        </section>
+
+        <section class="playlist">
+            <h2>Playlist</h2>
+            <ul id="playlist">
+                <!-- Músicas carregadas aqui -->
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 TuneWave. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
